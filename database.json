@@ -1,0 +1,6 @@
+{
+  "users": [
+    { "username": "rian", "password": "1", "role": "developer", "durasi": "9999" },
+    { "username": "riyu", "password": "123", "role": "king", "durasi": "9999" }
+  ]
+}
